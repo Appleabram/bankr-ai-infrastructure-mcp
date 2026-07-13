@@ -1,0 +1,12 @@
+{
+  "name": "bankr-ai-infrastructure-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AI agent infrastructure: orchestration, workflows, monitoring, optimization, knowledge management. Agent development tools.",
+  "type": "module",
+  "main": "index.js",
+  "keywords": ["mcp", "mcp-server", "ai", "agent", "infrastructure", "orchestration", "workflow", "monitoring", "optimization"],
+  "author": "Bankr Industrial",
+  "license": "MIT",
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0" },
+  "engines": { "node": ">=18.0.0" }
+}
